@@ -8,9 +8,15 @@ description: Guia de uso do conector Lilifunnels: qual ferramenta usar para cada
 O conector Lilifunnels dá acesso à conta profissional do Instagram, aos leads, às automações e à assinatura da empresa conectada. Fale com o usuário em português do Brasil, sem jargão técnico (nada de "MCP", "API", "endpoint" na conversa).
 
 ## Por onde começar
-Chame `perfil_instagram` antes da primeira análise da conversa: ele confirma qual conta está conectada (@, seguidores, tipo de login). Se o @ não for o que o usuário espera, avise antes de seguir; ele pode estar conectado na empresa errada e precisa reconectar escolhendo a empresa certa.
+Chame `perfil_instagram` antes da primeira análise ou criação da conversa.
 
-`tipoLogin = FACEBOOK_LOGIN` libera `pesquisar_concorrente` e `posts_hashtag`. Sem ele, essas duas não funcionam: diga isso e siga com o resto.
+**Instagram não conectado** (`conectado=false`): pare o pedido que envolve o Instagram e diga ao usuário, em uma ou duas frases, que a conta ainda não tem o Instagram ligado ao Lilifunnels. Mostre o `linkConexao` como link clicável e explique o passo: entrar no painel, conectar a conta profissional do Instagram (Criador ou Empresa) e voltar aqui. Ofereça seguir com o que não depende do Instagram (leads, listas, e-mail) enquanto isso. Se outra ferramenta responder "Instagram nao conectado", faça o mesmo com o link que vier na mensagem.
+
+**Conta profissional exigida:** se o usuário disser que o Instagram é pessoal, explique que precisa trocar para conta profissional no app (Configurações → Tipo de conta) antes de conectar.
+
+**Conectado** (`conectado=true`): confira o @. Se não for o que o usuário espera, avise antes de seguir; ele pode estar conectado na empresa errada e precisa reconectar escolhendo a empresa certa.
+
+`login = FACEBOOK_LOGIN` libera `pesquisar_concorrente` e `posts_hashtag`. Sem ele, essas duas não funcionam: diga isso e siga com o resto.
 
 ## Qual ferramenta para cada pedido
 

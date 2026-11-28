@@ -9,7 +9,10 @@ Monte a automação "comentou a palavra → resposta pública → Direct → cap
 
 ## Antes de criar
 1. `listar_automacoes`: veja se já existe automação para a mesma palavra e para os mesmos posts.
-2. `listar_posts`: pegue o `id` dos posts certos (ou use "qualquer publicação" se o usuário pedir).
+2. Escolha onde a automação vale:
+   - post já publicado: `listar_posts` e o `id` em `mediaIds`;
+   - post agendado no Lilifunnels (ainda não publicado): o `id` que `publicar_instagram` devolveu, ou de `listar_publicacoes`, em `publicacoesAgendadas`. Quando o post sair, o Lilifunnels liga a automação ao post sozinho; até lá ela não dispara;
+   - todos os posts: `qualquerPublicacao=true`, só se o usuário pedir.
 3. `listar_listas`: escolha a lista onde o lead entra quando deixar o e-mail.
 
 ## Regras
@@ -18,6 +21,11 @@ Monte a automação "comentou a palavra → resposta pública → Direct → cap
 - Direct com botão de link (até 20 caracteres no título) e, se o usuário quiser leads, um segundo botão de postback ("Me avisa por e-mail") que leva à coleta do e-mail e à entrada na lista.
 - A resposta ao comentário pelo Direct só pode ser enviada uma vez. Mensagens seguintes dependem de a pessoa responder: deixe a coleta de e-mail depois de uma espera por resposta ou postback.
 - Escreva as mensagens na língua do público (regras de texto da skill `criar-post`); sem jargão técnico.
+
+## Post agendado + automação na mesma conversa
+1. Aprove e agende o post (skill `criar-post`) e guarde o `id` da publicação.
+2. Monte a automação com esse `id` em `publicacoesAgendadas` e peça a aprovação dela separadamente.
+3. Crie ativa: ela só começa a responder quando o post for publicado. Se o agendamento for cancelado ou falhar, a automação fica sem post (`publicacoesSemPost` em `consultar_automacao`): avise o usuário se ele perguntar pela automação.
 
 ## Aprovação
 Mostre a configuração final (palavra, posts, as 3 respostas públicas, o texto do Direct, o link, a lista e se fica ativa ou em rascunho) e só chame `criar_automacao` com `confirmadoPeloUsuario=true` depois de um "sim" explícito do usuário para essa configuração.

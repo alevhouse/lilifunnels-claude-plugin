@@ -5,7 +5,8 @@ Conecte o Instagram da sua empresa ao Claude e deixe a Lili cuidar do que toma o
 ## O que você pode pedir
 - "Faça um diagnóstico do meu Instagram" — métricas, melhores posts, público e o que fazer nas próximas semanas.
 - "Me dá ideias de posts para este mês" e "Cria um carrossel sobre..." — com texto escrito para o seu público e arte pronta, mostrada numa prévia do post antes de qualquer publicação.
-- "Agenda esse post para sexta às 18h" — publicação e agendamento no Instagram, sempre com a sua aprovação.
+- "Agenda esse post para sexta às 18h" — publicação e agendamento no Instagram (inclusive vários posts e Reels de teste), sempre com a sua aprovação.
+- "Quem comentar GUIA no post de sexta recebe o material" — automação pronta antes do post sair, ligada a ele quando for publicado.
 - "Quem comentar IA recebe o link no Direct" — automação de comentário com resposta pública, Direct e captura de e-mail.
 - "Como estão meus leads?" e "Quanto falta do meu teste?" — leads, listas e situação da assinatura.
 

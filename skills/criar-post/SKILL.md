@@ -50,6 +50,9 @@ Peça a aprovação de: a arte final, a legenda e o horário (agora ou data e ho
 Só depois do "sim" explícito para aquela arte, legenda e horário:
 - `publicar_instagram` com `tipo` (IMAGE, CAROUSEL ou REELS), as `urlPublica` na ordem, a `legenda`, `agendarPara` se for agendado e `confirmadoPeloUsuario=true`.
 - Carrossel: 2 a 10 itens, imagens em JPEG, todas na mesma proporção do primeiro slide.
+- Reels de teste: com `reelDeTeste`, o Reel aparece primeiro só para quem não segue a conta. `MANUAL` deixa o usuário decidir no app se compartilha com os seguidores; `AUTOMATICO` deixa o Instagram compartilhar se o Reel performar bem. Ofereça quando o usuário quiser testar um gancho ou tema sem expor os seguidores; só vale para REELS.
+- Vários posts: cada um é um agendamento próprio (um `publicar_instagram` por post, cada um com seu `agendarPara`). Mostre o calendário completo, peça a aprovação de cada post e agende um por um.
+- Se o post tiver CTA de palavra-chave, depois de agendar crie a automação ligada a ele (skill `automacao-comentarios`, com o `id` da publicação em `publicacoesAgendadas`).
 - Confira em `listar_publicacoes`. `UNKNOWN` ou `PUBLISHING`: não publique de novo.
 
 Vídeo ou imagem do próprio usuário que não está na biblioteca: `preparar_upload_midia` devolve o endereço de envio e a `urlPublica` para usar na publicação.
