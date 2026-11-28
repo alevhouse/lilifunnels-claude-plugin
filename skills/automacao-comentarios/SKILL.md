@@ -17,7 +17,7 @@ Monte a automação "comentou a palavra → resposta pública → Direct → cap
 - Palavra-chave com correspondência **exata**, ignorando maiúsculas e acentos, e variações comuns ("ia", "ia!", "quero ia", "ia 🔥"). Correspondência "contém" com palavras curtas pega comentários errados ("dia" contém "ia").
 - Direct com botão de link (até 20 caracteres no título) e, se o usuário quiser leads, um segundo botão de postback ("Me avisa por e-mail") que leva à coleta do e-mail e à entrada na lista.
 - A resposta ao comentário pelo Direct só pode ser enviada uma vez. Mensagens seguintes dependem de a pessoa responder: deixe a coleta de e-mail depois de uma espera por resposta ou postback.
-- Escreva as mensagens na língua do público (use a skill copy-instagram); sem jargão técnico.
+- Escreva as mensagens na língua do público (regras de texto da skill `criar-post`); sem jargão técnico.
 
 ## Aprovação
 Mostre a configuração final (palavra, posts, as 3 respostas públicas, o texto do Direct, o link, a lista e se fica ativa ou em rascunho) e só chame `criar_automacao` com `confirmadoPeloUsuario=true` depois de um "sim" explícito do usuário para essa configuração.

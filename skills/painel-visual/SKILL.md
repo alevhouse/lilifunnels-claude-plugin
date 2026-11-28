@@ -5,7 +5,7 @@ description: "Apresentação visual dos resultados de Instagram do Lilifunnels: 
 
 # Lilifunnels · Painel visual (Lilifunnels)
 
-Esta skill define **como mostrar** os resultados das skills de Instagram (`estudio-instagram`, `design-de-posts`, `copy-instagram`). Ela não muda a análise: muda a apresentação. Em vez de paredes de texto e tabelas, o usuário vê painéis bonitos, com as fotos reais dos posts, a marca Lilifunnels e botões para o próximo passo. Fale em português do Brasil.
+Esta skill define **como mostrar** os resultados das skills de Instagram (`diagnostico-instagram`, `criar-post`, `automacao-comentarios`). Ela não muda a análise: muda a apresentação. Em vez de paredes de texto e tabelas, o usuário vê painéis bonitos, com as fotos reais dos posts, a marca Lilifunnels e botões para o próximo passo. Fale em português do Brasil.
 
 ## Quando usar
 
@@ -41,7 +41,7 @@ Regras:
 - O logo tem fundo branco quadrado. Mostre sempre **recortado em círculo**: `width/height` iguais, `border-radius:50%`, `object-fit:cover`, sobre um círculo creme. Nunca como quadrado solto.
 - Cabeçalho fixo em todo painel: logo + "Lilifunnels · Estúdio de Instagram" + @ do perfil analisado + período.
 - No corpo, respeite o tema do chat (variáveis CSS do Visualizer para fundo e texto) e use as cores da marca só como acento. Texto sempre legível nos modos claro e escuro.
-- Se o perfil analisado tiver identidade própria (Ficha de Marca da `design-de-posts`), a arte de posts segue a marca do cliente; o painel segue a marca Lilifunnels.
+- Se o perfil analisado tiver identidade própria (Design System ou cores e fontes levantadas na skill `criar-post`), a arte de posts segue a marca do cliente; o painel segue a marca Lilifunnels.
 
 ## Dados e imagens
 
