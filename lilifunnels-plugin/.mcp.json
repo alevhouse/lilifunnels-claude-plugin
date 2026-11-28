@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lilifunnels": {
+      "type": "http",
+      "url": "https://api.lilifunnels.com/mcp/lilifunnels"
+    }
+  }
+}

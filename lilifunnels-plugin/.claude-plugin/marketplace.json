@@ -1,0 +1,15 @@
+{
+  "name": "lilifunnels",
+  "description": "Plugin oficial do Lilifunnels para o Claude.",
+  "owner": {
+    "name": "Lilifunnels",
+    "url": "https://www.lilifunnels.com"
+  },
+  "plugins": [
+    {
+      "name": "lilifunnels",
+      "source": "./",
+      "description": "Instagram e leads no Claude: diagnóstico, artes, publicação, automação de comentários e leads."
+    }
+  ]
+}

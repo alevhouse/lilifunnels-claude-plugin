@@ -1,0 +1,31 @@
+# Lilifunnels
+
+Conecte o Instagram da sua empresa ao Claude e deixe a Lili cuidar do que toma o seu tempo: entender o que funciona no perfil, criar posts na sua identidade visual, publicar ou agendar, responder quem comenta e transformar comentários em leads.
+
+## O que você pode pedir
+- "Faça um diagnóstico do meu Instagram" — métricas, melhores posts, público e o que fazer nas próximas semanas.
+- "Me dá ideias de posts para este mês" e "Cria um carrossel sobre..." — com texto escrito para o seu público e arte pronta, mostrada numa prévia do post antes de qualquer publicação.
+- "Agenda esse post para sexta às 18h" — publicação e agendamento no Instagram, sempre com a sua aprovação.
+- "Quem comentar IA recebe o link no Direct" — automação de comentário com resposta pública, Direct e captura de e-mail.
+- "Como estão meus leads?" e "Quanto falta do meu teste?" — leads, listas e situação da assinatura.
+
+## Instalar
+
+No Claude Code:
+
+```
+/plugin marketplace add alevhub/lilifunnels-claude-plugin
+/plugin install lilifunnels@lilifunnels
+```
+
+No Claude (web e desktop): Customize > Plugins > adicionar marketplace `alevhub/lilifunnels-claude-plugin`.
+
+## Como começar
+1. Crie sua conta em https://www.lilifunnels.com e conecte o Instagram profissional.
+2. Instale o plugin e conecte o conector **Lilifunnels**: você faz login no Lilifunnels e escolhe a empresa.
+3. Peça ao Claude um diagnóstico do seu perfil.
+
+Nada é publicado, respondido ou automatizado sem a sua confirmação no chat.
+
+## Dados
+O plugin acessa, pelo conector `api.lilifunnels.com`, os dados da conta Lilifunnels que você autorizar: métricas e posts do Instagram conectado, comentários, leads, listas, automações e mídias. Imagens geradas para posts ficam temporariamente no armazenamento do Lilifunnels para a publicação. O plugin não guarda dados por conta própria. Política de privacidade: https://www.lilifunnels.com/privacy-policy · Termos de uso: https://www.lilifunnels.com/terms
