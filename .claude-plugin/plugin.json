@@ -1,7 +1,7 @@
 {
   "name": "lilifunnels",
   "displayName": "Lilifunnels",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Instagram e leads no Claude: diagnóstico do perfil, ideias e artes na identidade da marca, publicação e agendamento, automação de comentários para o Direct e captura de leads.",
   "author": {
     "name": "Lilifunnels",
@@ -10,5 +10,19 @@
   "homepage": "https://www.lilifunnels.com",
   "license": "LicenseRef-Proprietary",
   "privacyPolicyUrl": "https://www.lilifunnels.com/privacy-policy",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "keywords": [
+    "instagram",
+    "marketing",
+    "redes sociais",
+    "leads",
+    "automação",
+    "social media",
+    "conteúdo",
+    "e-mail marketing"
+  ],
+  "repository": "https://github.com/alevhouse/lilifunnels-claude-plugin",
+  "documentationUrl": "https://github.com/alevhouse/lilifunnels-claude-plugin#readme",
+  "supportUrl": "https://github.com/alevhouse/lilifunnels-claude-plugin/issues",
+  "termsOfServiceUrl": "https://www.lilifunnels.com/terms"
 }

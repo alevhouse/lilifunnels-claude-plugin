@@ -9,6 +9,13 @@ Conecte o Instagram da sua empresa ao Claude e deixe a Lili cuidar do que toma o
 - "Quem comentar IA recebe o link no Direct" — automação de comentário com resposta pública, Direct e captura de e-mail.
 - "Como estão meus leads?" e "Quanto falta do meu teste?" — leads, listas e situação da assinatura.
 
+## Skills incluídas
+- **usar-lilifunnels**: qual ferramenta usar para cada pedido, regras de métricas e confirmações.
+- **diagnostico-instagram**: diagnóstico do perfil com números da própria conta e ações para as próximas semanas.
+- **criar-post**: texto, arte na identidade da marca, prévia, aprovação e publicação ou agendamento.
+- **automacao-comentarios**: comentário com palavra-chave → resposta pública → Direct → captura do lead.
+- **painel-visual**: resultados em painéis com a marca Lilifunnels e as fotos reais dos posts.
+
 ## Instalar
 
 No Claude Code:
@@ -28,4 +35,6 @@ No Claude (web e desktop): Customize > Plugins > adicionar marketplace `alevhous
 Nada é publicado, respondido ou automatizado sem a sua confirmação no chat.
 
 ## Dados
-O plugin acessa, pelo conector `api.lilifunnels.com`, os dados da conta Lilifunnels que você autorizar: métricas e posts do Instagram conectado, comentários, leads, listas, automações e mídias. Imagens geradas para posts ficam temporariamente no armazenamento do Lilifunnels para a publicação. O plugin não guarda dados por conta própria. Política de privacidade: https://www.lilifunnels.com/privacy-policy · Termos de uso: https://www.lilifunnels.com/terms
+O plugin acessa, pelo conector `api.lilifunnels.com`, os dados da conta Lilifunnels que você autorizar: métricas e posts do Instagram conectado, comentários, leads, listas, automações e mídias. Imagens geradas para posts ficam temporariamente no armazenamento do Lilifunnels para a publicação. O plugin não guarda dados por conta própria. 
+- Política de privacidade: https://www.lilifunnels.com/privacy-policy
+- Termos de uso: https://www.lilifunnels.com/terms
