@@ -14,11 +14,11 @@ Conecte o Instagram da sua empresa ao Claude e deixe a Lili cuidar do que toma o
 No Claude Code:
 
 ```
-/plugin marketplace add alevhub/lilifunnels-claude-plugin
+/plugin marketplace add alevhouse/lilifunnels-claude-plugin
 /plugin install lilifunnels@lilifunnels
 ```
 
-No Claude (web e desktop): Customize > Plugins > adicionar marketplace `alevhub/lilifunnels-claude-plugin`.
+No Claude (web e desktop): Customize > Plugins > adicionar marketplace `alevhouse/lilifunnels-claude-plugin`.
 
 ## Como começar
 1. Crie sua conta em https://www.lilifunnels.com e conecte o Instagram profissional.
