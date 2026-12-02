@@ -27,5 +27,14 @@ Monte a automação "comentou a palavra → resposta pública → Direct → cap
 2. Monte a automação com esse `id` em `publicacoesAgendadas` e peça a aprovação dela separadamente.
 3. Crie ativa: ela só começa a responder quando o post for publicado. Se o agendamento for cancelado ou falhar, a automação fica sem post (`publicacoesSemPost` em `consultar_automacao`): avise o usuário se ele perguntar pela automação.
 
+## Instagram + e-mail
+Se o lead deve receber e-mail depois de deixar o endereço no Direct:
+1. Monte antes o fluxo de e-mail da lista (skill `campanhas-email`, seção 10) e ative.
+2. Nesta automação, depois da coleta do e-mail (`COLETA_DADO`), use `ATRIBUIR_LISTA` com a lista do fluxo, `criarContatoSeNecessario=true`, `atualizarContatoExistente=true` e `dispararAutomacoesDaLista=true`.
+3. Mostre as duas automações juntas para aprovação, crie, e confira as duas com `consultar_automacao`.
+
+## Depois de criar
+Confira com `consultar_automacao` que palavra-chave, posts, as 3 respostas públicas, a lista e o status ficaram como aprovados. Para corrigir, use `editar_automacao` (passos sempre completos, mesmos ids) em vez de criar outra automação para a mesma palavra.
+
 ## Aprovação
 Mostre a configuração final (palavra, posts, as 3 respostas públicas, o texto do Direct, o link, a lista e se fica ativa ou em rascunho) e só chame `criar_automacao` com `confirmadoPeloUsuario=true` depois de um "sim" explícito do usuário para essa configuração.

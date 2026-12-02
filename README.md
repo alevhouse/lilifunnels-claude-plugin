@@ -8,6 +8,7 @@ Conecte o Instagram da sua empresa ao Claude e deixe a Lili cuidar do que toma o
 - "Agenda esse post para sexta às 18h" — publicação e agendamento no Instagram (inclusive vários posts e Reels de teste), sempre com a sua aprovação.
 - "Quem comentar GUIA no post de sexta recebe o material" — automação pronta antes do post sair, ligada a ele quando for publicado.
 - "Quem comentar IA recebe o link no Direct" — automação de comentário com resposta pública, Direct e captura de e-mail.
+- "Manda um e-mail da promoção para minhas listas" — campanha ou sequência de e-mail com teste antes, agendamento, conferência, correção de horário e resultado (aberturas e cliques).
 - "Como estão meus leads?" e "Quanto falta do meu teste?" — leads, listas e situação da assinatura.
 
 ## Skills incluídas
@@ -15,6 +16,8 @@ Conecte o Instagram da sua empresa ao Claude e deixe a Lili cuidar do que toma o
 - **diagnostico-instagram**: diagnóstico do perfil com números da própria conta e ações para as próximas semanas.
 - **criar-post**: texto, arte na identidade da marca, prévia, aprovação e publicação ou agendamento.
 - **automacao-comentarios**: comentário com palavra-chave → resposta pública → Direct → captura do lead.
+- **escrever-emails**: e-mails e sequências no tom e formato que você escolher (conversa de café, direto, animado ou especialista), com assuntos curtos ou longos e dicas para fugir da aba Promoções.
+- **campanhas-email**: campanhas e sequências de e-mail, do texto ao resultado, inclusive e-mails para leads vindos do Instagram.
 - **painel-visual**: resultados em painéis com a marca Lilifunnels e as fotos reais dos posts.
 
 ## Instalar
