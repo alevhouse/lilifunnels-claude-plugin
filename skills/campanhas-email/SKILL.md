@@ -7,6 +7,13 @@ description: Cria, testa, agenda, confere, corrige e mede campanhas e sequência
 
 Leia antes a skill `usar-lilifunnels` (regras de confirmação). Fale sem jargão técnico com o usuário.
 
+## 0. Confira o domínio de envio (antes de tudo)
+A conta só envia e-mail com um domínio próprio registrado e verificado na AWS pelo Lilifunnels.
+1. Chame `status_dominio_email`.
+2. **`prontoParaEnviar=true`**: siga. Diga qual remetente vai aparecer (`remetente` e `nomeRemetente`) e sugira nome de pessoa ("Ana | Marca") se estiver só a marca.
+3. **`prontoParaEnviar=false`** ou nenhum domínio: não agende nada, nem o teste. Explique em uma ou duas frases que falta registrar e verificar o domínio de e-mail e mande para https://www.lilifunnels.com/settings/domains. Se o status for `PENDING_DNS` ou `VERIFYING`, diga que faltam os registros de DNS mostrados nessa página (ou que a verificação ainda está em andamento) e que pode levar algumas horas. `FAILED`: peça para conferir os registros e verificar de novo. Enquanto isso, dá para escrever os e-mails e criar os templates.
+4. Se a ferramenta não existir, pergunte se o domínio já está verificado em https://www.lilifunnels.com/settings/domains antes de agendar.
+
 ## 1. Entenda a oferta antes de escrever
 - Se houver página de venda, leia. Preço, parcelamento, prazo, bônus, garantia e "reajuste" saem da página ou do usuário — nunca de suposição.
 - Se a página não bater com o que o usuário disse (preço diferente, sem data final, sem menção a reajuste), avise e pergunte qual vale antes de escrever. Páginas podem vir em cache: o que o usuário vê na tela vale mais.

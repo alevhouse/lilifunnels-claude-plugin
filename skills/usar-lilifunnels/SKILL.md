@@ -35,6 +35,7 @@ Chame `perfil_instagram` antes da primeira análise ou criação de Instagram da
 | Responder um comentário | `comentarios_post` → `responder_comentario` |
 | Automação de comentário para Direct (com ou sem e-mail depois) | ver skill `automacao-comentarios` |
 | Campanha ou sequência de e-mail | ver skill `campanhas-email` |
+| Se a conta pode enviar e-mail (domínio registrado e verificado) | `status_dominio_email`; sem domínio pronto, direcione para https://www.lilifunnels.com/settings/domains |
 | Ver uma automação ou campanha | `listar_automacoes`, `consultar_automacao` |
 | Corrigir uma automação ou campanha (horário, lista, passos, nome) | `editar_automacao` — ver skill `campanhas-email` |
 | Corrigir o texto de um e-mail | `atualizar_template_email` |

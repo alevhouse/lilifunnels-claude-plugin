@@ -12,7 +12,8 @@ Se a pessoa ainda não disse, pergunte de uma vez (uma pergunta por item, com op
 
 1. **Objetivo**: vender uma oferta · nutrir e criar confiança · avisar uma novidade · reativar quem sumiu.
 2. **Tom**:
-   - *Conversa de café*: primeira pessoa, frases curtas, como mensagem para um conhecido. Conta algo, pergunta algo.
+   - *Conversa de café*: primeira pessoa, como quem conta algo para um conhecido na mesa do café. Parágrafos corridos de 2 a 4 frases, uma ideia puxando a outra (nada de frases soltas, uma por linha). Uma cena do dia a dia ou uma história por e-mail, perguntas no meio do texto e um pedido de resposta no fim. Sem lista de benefícios, sem preço riscado e sem negrito de oferta. O preço aparece no máximo uma vez, só nos e-mails de prazo ("até quinta ele fica em 12x de R$ 97,70"). Assinatura só com o primeiro nome.
+     Exemplo: "Sabe aquela sensação de chegar em casa sem energia nenhuma e pensar 'hoje não dá para estudar'? Eu entendo. E é justamente por isso que quero te mostrar uma história."
    - *Profissional direto*: claro e objetivo, sem gírias, benefícios em poucas linhas.
    - *Animado*: energia alta, frases de impacto, exclamações com moderação.
    - *Especialista*: explica um ponto com profundidade e chega na oferta como consequência.
@@ -25,6 +26,9 @@ Se a pessoa ainda não disse, pergunte de uma vez (uma pergunta por item, com op
 6. **Caixa de entrada**: priorizar a Principal (aceita menos elementos de venda) ou aceitar Promoções (pode ter botão e preço em destaque).
 
 Ao final, ofereça salvar as escolhas como preferência para as próximas vezes. Só salve se a pessoa disser que sim.
+
+Antes de mostrar, releia cada e-mail em voz alta: se parecer anúncio ou lista de frases, reescreva em parágrafos.
+Frases que falam pela pessoa ("dezembro sempre me deixa pensativa") são sugestão: avise que ela pode trocar por uma história real dela.
 
 ## 2. Junte os fatos antes de escrever
 - Preço, parcelamento, prazo, bônus, garantia: da página de venda ou da pessoa. Se a página não bater com o que ela disse, pergunte qual vale.
@@ -64,4 +68,5 @@ Monte primeiro uma tabela: data, horário, objetivo do e-mail, assunto e formato
 - Varie o horário entre os e-mails (manhã, almoço, noite) para descobrir com as métricas qual funciona com a lista.
 
 ## 7. Entregue e passe adiante
+Antes de oferecer o agendamento, lembre que a conta precisa de domínio de envio verificado (seção 0 da skill `campanhas-email`).
 Mostre a tabela da sequência e cada e-mail: assunto (com as alternativas), texto e chance de Principal. Ajuste até a pessoa aprovar. Depois, siga a skill `campanhas-email`: criar os templates, testar na lista de testes, agendar e conferir.
