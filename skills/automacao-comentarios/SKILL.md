@@ -17,7 +17,9 @@ Monte a automação "comentou a palavra → resposta pública → Direct → cap
 
 ## Regras
 - **Sempre** inclua a resposta pública no comentário com **3 variações** (estratégia aleatória), para nenhum comentário ficar sem resposta.
-- Palavra-chave com correspondência **exata**, ignorando maiúsculas e acentos, e variações comuns ("ia", "ia!", "quero ia", "ia 🔥"). Correspondência "contém" com palavras curtas pega comentários errados ("dia" contém "ia").
+- Escolha a correspondência pelo tamanho da palavra, sempre ignorando maiúsculas e acentos:
+  - **Palavra curta** (até 4 letras, como "ia", "sql", "git"): `EXATA`, com as variações comuns ("ia", "ia!", "quero ia", "ia 🔥"). "Contém" com palavra curta pega comentário errado ("dia" contém "ia").
+  - **Palavra longa** (5 letras ou mais, como "entrevista", "lógica", "roadmap"): `CONTEM`, com só a palavra em `palavrasChave`. Com `EXATA`, quem comenta a palavra com emojis ("entrevista 🙌🌿") ou com texto junto não recebe nada, e não dá para listar todos os emojis.
 - Direct com botão de link (até 20 caracteres no título) e, se o usuário quiser leads, um segundo botão de postback ("Me avisa por e-mail") que leva à coleta do e-mail e à entrada na lista.
 - A resposta privada ao comentário (`modo: "PRIVADA"`) só pode ser enviada uma vez. Mensagens seguintes dependem de a pessoa responder: deixe a coleta de e-mail depois de uma espera por resposta ou postback.
 - Escreva as mensagens na língua do público (regras de texto da skill `criar-post`); sem jargão técnico.
@@ -25,7 +27,7 @@ Monte a automação "comentou a palavra → resposta pública → Direct → cap
 ## Formato dos passos (siga exatamente o modelo "instagram-link-comentario")
 Fluxo: `GATILHO_INSTAGRAM_COMENTARIO` → resposta pública → resposta privada → `ENCERRAR`.
 
-1. **Gatilho** `GATILHO_INSTAGRAM_COMENTARIO`: `palavrasChave`, `tipoCorrespondencia: "EXATA"`, `ignorarMaiusculas: true`, `ignorarAcentos: true` e `mediaIds` / `publicacoesAgendadas`.
+1. **Gatilho** `GATILHO_INSTAGRAM_COMENTARIO`: `palavrasChave`, `tipoCorrespondencia` (`EXATA` ou `CONTEM`, conforme a regra da palavra-chave), `ignorarMaiusculas: true`, `ignorarAcentos: true` e `mediaIds` / `publicacoesAgendadas`.
 2. **Resposta pública** `INSTAGRAM_RESPOSTA_COMENTARIO` com `configInstagram.modo: "PUBLICA"`, `estrategiaVariacao: "ALEATORIA"` e as 3 frases em `variacoes`. **Sem `conteudos`.**
 3. **Direct** `INSTAGRAM_RESPOSTA_COMENTARIO` (não `INSTAGRAM_MENSAGEM`) com `modo: "PRIVADA"` e `conteudos: [{ tipo: "BOTOES", texto, botoes: [{ id, titulo, acao: "ABRIR_URL", url, rastrearClique: true }] }]`. Botão de postback: `acao: "POSTBACK"` com `payload`.
 4. **Fim** `ENCERRAR` com `configEncerramento.motivo: "CONCLUIDO"`.
